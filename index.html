@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhargav's Portfolio | DevOps & Cloud Engineer</title>
+    <meta name="description" content="Portfolio of Bhargav, showcasing projects in DevSecOps, AWS Infrastructure, and OpenShift Virtualization.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background animations -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">B.</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero fade-in">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="greeting">Hi, I'm <span class="highlight">Bhargav</span></h1>
+                    <h2 class="title">Cloud & DevSecOps Engineer</h2>
+                    <p class="subtitle">Building secure, scalable, and automated infrastructure for the modern enterprise.</p>
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn primary">View My Work</a>
+                        <a href="#contact" class="btn secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <img src="assets/profile.png" alt="Bhargav Avatar" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2 class="section-title fade-in">Featured Projects</h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in">
+                    <div class="card-image-wrapper">
+                        <img src="assets/devsecops.png" alt="DevSecOps Pipeline" class="project-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>DevSecOps Secure CI/CD Pipeline</h3>
+                        <p>A modern, secure CI/CD workflow designed to catch vulnerabilities, hardcoded secrets (Gitleaks), and IaC misconfigurations (tfsec) early in the development lifecycle using GitHub Actions.</p>
+                        <div class="tags">
+                            <span class="tag">GitHub Actions</span>
+                            <span class="tag">Trivy</span>
+                            <span class="tag">Security</span>
+                        </div>
+                        <a href="https://github.com/bhargav8123/devsecops-secure-cicd-pipeline" class="project-link" target="_blank" rel="noopener noreferrer">View Repository <span>&rarr;</span></a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in">
+                    <div class="card-image-wrapper">
+                        <img src="assets/aws_infra.png" alt="AWS Infrastructure" class="project-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>Terraform AWS Enterprise Infrastructure</h3>
+                        <p>A production-grade, modular AWS infrastructure provisioning codebase using Terraform. Includes robust environment segregation and CI/CD pipelines.</p>
+                        <div class="tags">
+                            <span class="tag">Terraform</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">IaC</span>
+                        </div>
+                        <a href="https://github.com/bhargav8123/terraform-aws-enterprise-infra" class="project-link" target="_blank" rel="noopener noreferrer">View Repository <span>&rarr;</span></a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card fade-in">
+                    <div class="card-image-wrapper">
+                        <img src="assets/openshift.png" alt="OpenShift KubeVirt" class="project-img">
+                    </div>
+                    <div class="card-content">
+                        <h3>OpenShift KubeVirt VM Automation</h3>
+                        <p>Ansible playbooks and roles to automate the management of OpenShift Virtualization (KubeVirt) VMs, configuring networking, storage, and cloud-init setups.</p>
+                        <div class="tags">
+                            <span class="tag">OpenShift</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">Ansible</span>
+                        </div>
+                        <a href="https://github.com/bhargav8123/openshift-kubevirt-vm-automation" class="project-link" target="_blank" rel="noopener noreferrer">View Repository <span>&rarr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section fade-in">
+            <h2 class="section-title">Let's Connect</h2>
+            <p>I'm always open to discussing new opportunities and technical challenges.</p>
+            <div class="social-links">
+                <a href="https://github.com/bhargav8123" target="_blank" rel="noopener noreferrer" class="social-btn">
+                    GitHub
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bhargav. Built with code and cloud.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
